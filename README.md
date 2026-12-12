@@ -73,5 +73,5 @@ To publish the built site with Firebase Hosting, first configure Hosting for thi
 
 ```powershell
 npm run build
-npx firebase-tools deploy --only hosting --project YOUR_FIREBASE_PROJECT_ID
+npx firebase-tools deploy --only hosting --project auction-94588
 ```
